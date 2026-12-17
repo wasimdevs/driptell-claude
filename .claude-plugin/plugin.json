@@ -16,5 +16,7 @@
   ],
   "displayName": "DripTell",
   "repository": "https://github.com/wasimdevs/driptell-claude",
-  "license": "Proprietary"
+  "license": "Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://driptell.com/privacy-policy"
 }
