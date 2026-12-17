@@ -1,0 +1,20 @@
+{
+  "name": "driptell",
+  "author": {
+    "name": "DripTell",
+    "url": "https://driptell.com"
+  },
+  "version": "0.1.4",
+  "homepage": "https://driptell.com/integrations/mcp",
+  "description": "Manage DripTell conversations, contacts, leads, campaigns, and meetings from chat.",
+  "keywords": [
+    "crm",
+    "leads",
+    "campaigns",
+    "inbox",
+    "whatsapp"
+  ],
+  "displayName": "DripTell",
+  "repository": "https://github.com/wasimdevs/driptell-claude",
+  "license": "Proprietary"
+}

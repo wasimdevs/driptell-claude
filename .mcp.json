@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "driptell": {
+      "type": "http",
+      "url": "https://app.driptell.com/api/mcp"
+    }
+  }
+}
